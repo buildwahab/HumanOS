@@ -42,6 +42,6 @@ The 51 structures and groups represent selected anatomy. This original geometric
 
 ## Deploy
 
-dist is a self-contained static site. The workflow in .github/workflows/deploy.yml runs the verifier on every push and pull request, then publishes dist to GitHub Pages when main changes. Set Settings → Pages → Source to GitHub Actions; the workflow can also enable Pages on its first run.
+dist is a self-contained static site. The workflow in .github/workflows/deploy.yml runs the verifier on every push and pull request, then publishes dist to GitHub Pages when main changes. Set Settings → Pages → Source to GitHub Actions once before the first deploy.
 
 The site makes no analytics, cookie or third-party requests. For a stricter deployment, serve it with a Content-Security-Policy and the usual security headers.
