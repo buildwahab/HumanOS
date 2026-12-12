@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9f6ec">
+<meta name="description" content="HumanOS is an interactive 3D anatomy atlas for exploring body systems, guided study notes, quizzes, physiology simulations and cross-sections. Runs entirely in your browser.">
+<title>HumanOS 2 · Anatomy Atlas</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<button id="home" aria-label="Reset HumanOS"><img src="mark.svg" width="41" alt="">Human<span>OS</span><em>v2</em></button>
+<nav>
+<button class="active" id="explore" data-i="cube">Atlas</button>
+<button id="sim" data-i="pulse"><span class="long">Simulations</span><span class="short">Lab</span></button><button id="quiz" data-i="cap">Quiz</button>
+</nav>
+<div class="actions"><button id="level" data-i="book" aria-label="Student reading level" title="Reading level"><span>Student</span><svg viewBox="0 0 16 16" width="14"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 6l5 5 5-5"/></svg></button>
+<button id="saved" aria-label="Saved structures" data-i="bookmark" title="Saved structures"></button><button id="help" data-i="help" aria-label="Help and references"></button></div>
+</header>
+<main>
+<div id="paper"></div>
+<canvas id="atlas" tabindex="0" aria-label="3D body. Drag to rotate, scroll to zoom or use arrow keys and plus or minus."></canvas>
+<div id="wait"><img width="52" src="mark.svg" alt="">Preparing the body…</div>
+<svg id="leaders" width="100%" height="100%"></svg>
+<div id="pins"></div>
+<div id="tip"></div>
+<aside id="left" class="panel">
+<div class="bar"><h2 data-i="layers">Body systems</h2><button data-i="reset" id="restore" title="Restore default layers"></button><button id="closeLayers" class="mobile" data-i="x" aria-label="Close layers"></button></div>
+<button data-i="search" id="find" title="Search anatomy"><span>Search anatomy</span><kbd>/</kbd></button><div id="layers"></div>
+<div id="strength"><div class="between"><label for="opacity">Opacity</label><output id="percent"></output></div><input type="range" min="0" max="100" value="100" id="opacity"></div>
+</aside>
+<button id="quickSearch" class="mobile panel" data-i="search" title="Search anatomy"></button><div id="separate" class="panel" hidden><div class="between"><h2 data-i="spread">Separate organs</h2><button id="join" data-i="x" aria-label="Reassemble"></button></div><input id="space" type="range" min="0" max="100" value="72" aria-label="Distance between organs"><div class="between"><small>In place</small><small>Separated</small></div></div><aside id="detail" class="panel"></aside>
+<button class="panel" id="mini" hidden></button>
+<div class="panel" id="section" hidden>
+<div class="between"><h2 data-i="slice">Cross-section</h2><button data-i="x" id="endCut" aria-label="Close cross-section"></button></div>
+<div id="planes"><button>Coronal</button><button>Sagittal</button><button>Axial</button></div>
+<input type="range" min="0" max="100" value="50" id="depth" aria-label="Section depth">
+<div class="between" id="directions"></div>
+</div>
+<div id="dock" class="panel">
+<button class="mobile" id="openLayers" data-i="layers" title="Body systems"></button>
+<button id="play" data-i="pause" title="Pause animation"></button><i></i>
+<button id="out" data-i="minus" title="Zoom out"></button><button id="in" data-i="plus" title="Zoom in"></button>
+<button id="fit" data-i="fit" title="Fit full body"></button><i></i>
+<button id="labels" data-i="tag" class="on" title="Toggle labels"><span>Labels</span></button>
+<button id="cut" data-i="slice" title="Cross-section"><span>Section</span></button>
+<button id="spread" data-i="spread" title="Separate organs in 3D"></button><button id="spin" data-i="orbit" title="Auto-rotate"></button><i></i>
+<button id="reset" data-i="reset" title="Reset view and layers"></button>
+</div>
+<div id="orient"><button id="front" data-i="cube" aria-label="Anterior view, choose viewing direction" title="Choose viewing direction"><span id="facing">Anterior</span><svg viewBox="0 0 12 12"><path d="M2 4l4 4 4-4" stroke="currentColor" fill="none" stroke-width="1.5"/></svg></button></div>
+<div id="status"><span></span><b>Live simulation</b></div>
+</main>
+<dialog id="dialog"></dialog>
+<script type="module" src="main.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Python environment used by src/sculpt.py
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
