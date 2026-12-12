@@ -2,6 +2,11 @@
 
 An interactive 3D teaching atlas built for the browser. No build step, API keys or network services are required at runtime. Models, fonts and scripts are local. Further reading links open external websites.
 
+## Live
+
+- GitHub Pages: https://buildwahab.github.io/HumanOS/
+- Vercel: https://humanos-pi.vercel.app/
+
 ## Run locally
 
 Requires Node.js 24 or later.
