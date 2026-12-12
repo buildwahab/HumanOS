@@ -3,6 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "description": "An interactive 3D anatomy teaching atlas that runs entirely in the browser.",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "start": "node src/serve.mjs",

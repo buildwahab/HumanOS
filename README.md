@@ -45,3 +45,7 @@ The 51 structures and groups represent selected anatomy. This original geometric
 dist is a self-contained static site. The workflow in .github/workflows/deploy.yml runs the verifier on every push and pull request, then publishes dist to GitHub Pages when main changes. Set Settings → Pages → Source to GitHub Actions once before the first deploy.
 
 The site makes no analytics, cookie or third-party requests. For a stricter deployment, serve it with a Content-Security-Policy and the usual security headers.
+
+## License
+
+The HumanOS source code is released under the MIT License. See LICENSE. Third-party assets in dist keep their own licenses: Three.js (MIT), DM Sans (OFL) and Fraunces (OFL). Their license files are included in dist.
